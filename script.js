@@ -1,4 +1,14 @@
+const btn = document.getElementById("newJokeBtn")
+const setupEl = document.getElementById("setup")
+const punchEl = document.getElementById("punchline")
+const cardEl = document.getElementById("card")
+
+
+
 function loadJoke() {
+
+  console.log("1")
+  
   cardEl.classList.add('hidden');
 
   try {
