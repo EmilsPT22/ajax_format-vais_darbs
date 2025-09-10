@@ -1,18 +1,18 @@
-const btn = document.getElementById("newJokeBtn")
-const setupEl = document.getElementById("setup")
-const punchEl = document.getElementById("punchline")
-const cardEl = document.getElementById("card")
+const btn = document.getElementById("newJokeBtn");
+const setupEl = document.getElementById("setup");
+const punchEl = document.getElementById("punchline");
+const cardEl = document.getElementById("card");
 
 
 
 function loadJoke() {
 
-  console.log("1")
+  console.log("1");
   
   cardEl.classList.add('hidden');
 
   try {
-    const response = fetch('https://official-joke-api.appspot.com/random_joke');
+    const response = fetch('https://v2.jokeapi.dev/joke/Any?type=twopart');
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
 
     const data = response.json();
@@ -28,3 +28,4 @@ function loadJoke() {
 }
 
 btn.addEventListener('submit', loadJoke());
+
